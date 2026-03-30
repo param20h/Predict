@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Images</key>
+	<array>
+		<dict>
+			<key>ImageIndex</key>
+			<integer>31</integer>
+			<key>NumberOfROIs</key>
+			<integer>2</integer>
+			<key>ROIs</key>
+			<array>
+				<dict>
+					<key>Area</key>
+					<real>0.0</real>
+					<key>Center</key>
+					<string>(-74.000000, -278.500000, -175.000000)</string>
+					<key>Dev</key>
+					<real>0.0</real>
+					<key>IndexInImage</key>
+					<integer>0</integer>
+					<key>Length</key>
+					<real>0.0</real>
+					<key>Max</key>
+					<real>0.0</real>
+					<key>Mean</key>
+					<real>0.0</real>
+					<key>Min</key>
+					<real>0.0</real>
+					<key>Name</key>
+					<string>Left Anterior Descending Artery</string>
+					<key>NumberOfPoints</key>
+					<integer>0</integer>
+					<key>Point_mm</key>
+					<array/>
+					<key>Point_px</key>
+					<array/>
+					<key>Total</key>
+					<real>0.0</real>
+					<key>Type</key>
+					<integer>20</integer>
+				</dict>
+				<dict>
+					<key>Area</key>
+					<real>0.02288818359375</real>
+					<key>Center</key>
+					<string>(47.158863, -200.895828, -175.000000)</string>
+					<key>Dev</key>
+					<real>24.560905456542969</real>
+					<key>IndexInImage</key>
+					<integer>1</integer>
+					<key>Length</key>
+					<real>0.69833242893218994</real>
+					<key>Max</key>
+					<real>204</real>
+					<key>Mean</key>
+					<real>163.66667175292969</real>
+					<key>Min</key>
+					<real>130</real>
+					<key>Name</key>
+					<string>Left Anterior Descending Artery</string>
+					<key>NumberOfPoints</key>
+					<integer>18</integer>
+					<key>Point_mm</key>
+					<array>
+						<string>(46.704651, -201.546875, -175.000000)</string>
+						<string>(46.703125, -201.545349, -175.000000)</string>
+						<string>(46.314026, -201.156250, -175.000000)</string>
+						<string>(46.314026, -200.765625, -175.000000)</string>
+						<string>(46.312500, -200.764099, -175.000000)</string>
+						<string>(45.923412, -200.375000, -175.000000)</string>
+						<string>(46.312500, -199.985901, -175.000000)</string>
+						<string>(46.703125, -199.985901, -175.000000)</string>
+						<string>(47.093750, -199.985901, -175.000000)</string>
+						<string>(47.484375, -199.985901, -175.000000)</string>
+						<string>(47.873474, -200.375000, -175.000000)</string>
+						<string>(47.875000, -200.376526, -175.000000)</string>
+						<string>(48.264099, -200.765625, -175.000000)</string>
+						<string>(48.264099, -201.156250, -175.000000)</string>
+						<string>(48.264099, -201.546875, -175.000000)</string>
+						<string>(47.875000, -201.935974, -175.000000)</string>
+						<string>(47.484375, -201.935974, -175.000000)</string>
+						<string>(47.093750, -201.935974, -175.000000)</string>
+					</array>
+					<key>Point_px</key>
+					<array>
+						<string>(309.003922, 197.000000)</string>
+						<string>(309.000000, 197.003922)</string>
+						<string>(308.003922, 198.000000)</string>
+						<string>(308.003922, 199.000000)</string>
+						<string>(308.000000, 199.003922)</string>
+						<string>(307.003922, 200.000000)</string>
+						<string>(308.000000, 200.996078)</string>
+						<string>(309.000000, 200.996078)</string>
+						<string>(310.000000, 200.996078)</string>
+						<string>(311.000000, 200.996078)</string>
+						<string>(311.996078, 200.000000)</string>
+						<string>(312.000000, 199.996078)</string>
+						<string>(312.996078, 199.000000)</string>
+						<string>(312.996078, 198.000000)</string>
+						<string>(312.996078, 197.000000)</string>
+						<string>(312.000000, 196.003922)</string>
+						<string>(311.000000, 196.003922)</string>
+						<string>(310.000000, 196.003922)</string>
+					</array>
+					<key>Total</key>
+					<real>2455</real>
+					<key>Type</key>
+					<integer>20</integer>
+				</dict>
+			</array>
+		</dict>
+		<dict>
+			<key>ImageIndex</key>
+			<integer>32</integer>
+			<key>NumberOfROIs</key>
+			<integer>1</integer>
+			<key>ROIs</key>
+			<array>
+				<dict>
+					<key>Area</key>
+					<real>0.09613037109375</real>
+					<key>Center</key>
+					<string>(39.893829, -188.025925, -172.000000)</string>
+					<key>Dev</key>
+					<real>73.033309936523438</real>
+					<key>IndexInImage</key>
+					<integer>0</integer>
+					<key>Length</key>
+					<real>1.485134482383728</real>
+					<key>Max</key>
+					<real>377</real>
+					<key>Mean</key>
+					<real>224.55555725097656</real>
+					<key>Min</key>
+					<real>132</real>
+					<key>Name</key>
+					<string>Left Anterior Descending Artery</string>
+					<key>NumberOfPoints</key>
+					<integer>44</integer>
+					<key>Point_mm</key>
+					<array>
+						<string>(40.845276, -189.828125, -172.000000)</string>
+						<string>(40.843750, -189.826599, -172.000000)</string>
+						<string>(40.453125, -189.826599, -172.000000)</string>
+						<string>(40.064026, -189.437500, -172.000000)</string>
+						<string>(40.062500, -189.435974, -172.000000)</string>
+						<string>(39.671875, -189.435974, -172.000000)</string>
+						<string>(39.282776, -189.046875, -172.000000)</string>
+						<string>(39.281250, -189.045349, -172.000000)</string>
+						<string>(38.890625, -189.045349, -172.000000)</string>
+						<string>(38.501526, -188.656250, -172.000000)</string>
+						<string>(38.500000, -188.654724, -172.000000)</string>
+						<string>(38.110901, -188.265625, -172.000000)</string>
+						<string>(38.110901, -187.875000, -172.000000)</string>
+						<string>(38.109375, -187.873474, -172.000000)</string>
+						<string>(37.720276, -187.484375, -172.000000)</string>
+						<string>(37.720276, -187.093750, -172.000000)</string>
+						<string>(37.718750, -187.092224, -172.000000)</string>
+						<string>(37.329662, -186.703125, -172.000000)</string>
+						<string>(37.329662, -186.312500, -172.000000)</string>
+						<string>(37.718750, -185.923401, -172.000000)</string>
+						<string>(38.109375, -185.923401, -172.000000)</string>
+						<string>(38.500000, -185.923401, -172.000000)</string>
+						<string>(38.890625, -185.923401, -172.000000)</string>
+						<string>(39.279724, -186.312500, -172.000000)</string>
+						<string>(39.281250, -186.314026, -172.000000)</string>
+						<string>(39.671875, -186.314026, -172.000000)</string>
+						<string>(40.060974, -186.703125, -172.000000)</string>
+						<string>(40.062500, -186.704651, -172.000000)</string>
+						<string>(40.453125, -186.704651, -172.000000)</string>
+						<string>(40.842224, -187.093750, -172.000000)</string>
+						<string>(40.843750, -187.095276, -172.000000)</string>
+						<string>(41.232849, -187.484375, -172.000000)</string>
+						<string>(41.234375, -187.485901, -172.000000)</string>
+						<string>(41.623474, -187.875000, -172.000000)</string>
+						<string>(41.623474, -188.265625, -172.000000)</string>
+						<string>(41.625000, -188.267151, -172.000000)</string>
+						<string>(42.014099, -188.656250, -172.000000)</string>
+						<string>(42.015625, -188.657776, -172.000000)</string>
+						<string>(42.404724, -189.046875, -172.000000)</string>
+						<string>(42.404724, -189.437500, -172.000000)</string>
+						<string>(42.015625, -189.826599, -172.000000)</string>
+						<string>(42.014099, -189.828125, -172.000000)</string>
+						<string>(41.625000, -190.217224, -172.000000)</string>
+						<string>(41.234375, -190.217224, -172.000000)</string>
+					</array>
+					<key>Point_px</key>
+					<array>
+						<string>(294.003922, 227.000000)</string>
+						<string>(294.000000, 227.003922)</string>
+						<string>(293.000000, 227.003922)</string>
+						<string>(292.003922, 228.000000)</string>
+						<string>(292.000000, 228.003922)</string>
+						<string>(291.000000, 228.003922)</string>
+						<string>(290.003922, 229.000000)</string>
+						<string>(290.000000, 229.003922)</string>
+						<string>(289.000000, 229.003922)</string>
+						<string>(288.003922, 230.000000)</string>
+						<string>(288.000000, 230.003922)</string>
+						<string>(287.003922, 231.000000)</string>
+						<string>(287.003922, 232.000000)</string>
+						<string>(287.000000, 232.003922)</string>
+						<string>(286.003922, 233.000000)</string>
+						<string>(286.003922, 234.000000)</string>
+						<string>(286.000000, 234.003922)</string>
+						<string>(285.003922, 235.000000)</string>
+						<string>(285.003922, 236.000000)</string>
+						<string>(286.000000, 236.996078)</string>
+						<string>(287.000000, 236.996078)</string>
+						<string>(288.000000, 236.996078)</string>
+						<string>(289.000000, 236.996078)</string>
+						<string>(289.996078, 236.000000)</string>
+						<string>(290.000000, 235.996078)</string>
+						<string>(291.000000, 235.996078)</string>
+						<string>(291.996078, 235.000000)</string>
+						<string>(292.000000, 234.996078)</string>
+						<string>(293.000000, 234.996078)</string>
+						<string>(293.996078, 234.000000)</string>
+						<string>(294.000000, 233.996078)</string>
+						<string>(294.996078, 233.000000)</string>
+						<string>(295.000000, 232.996078)</string>
+						<string>(295.996078, 232.000000)</string>
+						<string>(295.996078, 231.000000)</string>
+						<string>(296.000000, 230.996078)</string>
+						<string>(296.996078, 230.000000)</string>
+						<string>(297.000000, 229.996078)</string>
+						<string>(297.996078, 229.000000)</string>
+						<string>(297.996078, 228.000000)</string>
+						<string>(297.000000, 227.003922)</string>
+						<string>(296.996078, 227.000000)</string>
+						<string>(296.000000, 226.003922)</string>
+						<string>(295.000000, 226.003922)</string>
+					</array>
+					<key>Total</key>
+					<real>14147</real>
+					<key>Type</key>
+					<integer>20</integer>
+				</dict>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

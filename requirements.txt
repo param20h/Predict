@@ -1,0 +1,36 @@
+# ============================================
+# PREDICT - CAC Segmentation Pipeline
+# ============================================
+
+# Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+monai>=1.3.0
+
+# Medical Imaging
+pydicom>=2.4.0
+nibabel>=5.2.0
+SimpleITK>=2.3.0
+
+# Image Processing
+opencv-python>=4.9.0
+scikit-image>=0.22.0
+
+# Data & Science
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+scipy>=1.12.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Training Utilities
+tqdm>=4.66.0
+tensorboard>=2.15.0
+pyyaml>=6.0
+
+# Testing
+pytest>=7.4.0
